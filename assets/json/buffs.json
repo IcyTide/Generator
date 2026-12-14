@@ -40,7 +40,7 @@
         "10067": {
             "34523": {
                 "1": {
-                    "name": "云芝竹沥羹",
+                    "name": "苍生·云芝竹沥羹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -49,7 +49,7 @@
                     }
                 },
                 "2": {
-                    "name": "云芝竹沥羹",
+                    "name": "苍生·云芝竹沥羹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -58,7 +58,7 @@
                     }
                 },
                 "3": {
-                    "name": "云芝竹沥羹",
+                    "name": "苍生·云芝竹沥羹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -67,7 +67,7 @@
                     }
                 },
                 "4": {
-                    "name": "云芝竹沥羹",
+                    "name": "苍生·云芝竹沥羹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -76,7 +76,7 @@
                     }
                 },
                 "5": {
-                    "name": "云芝竹沥羹",
+                    "name": "苍生·云芝竹沥羹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -85,7 +85,7 @@
                     }
                 },
                 "6": {
-                    "name": "云芝竹沥羹·精",
+                    "name": "苍生·云芝竹沥羹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -94,7 +94,7 @@
                     }
                 },
                 "7": {
-                    "name": "云芝竹沥羹·精",
+                    "name": "苍生·云芝竹沥羹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -103,7 +103,7 @@
                     }
                 },
                 "8": {
-                    "name": "云芝竹沥羹·精",
+                    "name": "苍生·云芝竹沥羹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -112,7 +112,7 @@
                     }
                 },
                 "9": {
-                    "name": "云芝竹沥羹·精",
+                    "name": "苍生·云芝竹沥羹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -121,7 +121,7 @@
                     }
                 },
                 "10": {
-                    "name": "云芝竹沥羹·精",
+                    "name": "苍生·云芝竹沥羹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -130,7 +130,7 @@
                     }
                 },
                 "11": {
-                    "name": "荏香豆腐羹",
+                    "name": "苍生·开锅豆腐",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -139,7 +139,7 @@
                     }
                 },
                 "12": {
-                    "name": "荏香豆腐羹",
+                    "name": "苍生·开锅豆腐",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -148,7 +148,7 @@
                     }
                 },
                 "13": {
-                    "name": "荏香豆腐羹",
+                    "name": "苍生·开锅豆腐",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -157,7 +157,7 @@
                     }
                 },
                 "14": {
-                    "name": "荏香豆腐羹",
+                    "name": "苍生·开锅豆腐",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -166,7 +166,7 @@
                     }
                 },
                 "15": {
-                    "name": "荏香豆腐羹",
+                    "name": "苍生·开锅豆腐",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -177,7 +177,7 @@
             },
             "34522": {
                 "1": {
-                    "name": "渝州小面",
+                    "name": "苍生·渝州小面",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -186,7 +186,7 @@
                     }
                 },
                 "2": {
-                    "name": "山城毛血旺",
+                    "name": "苍生·山城毛血旺",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -195,7 +195,7 @@
                     }
                 },
                 "3": {
-                    "name": "藤椒鱼片",
+                    "name": "苍生·藤椒鱼片",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -204,7 +204,7 @@
                     }
                 },
                 "4": {
-                    "name": "云州刀削面",
+                    "name": "苍生·云州刀削面",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -213,7 +213,7 @@
                     }
                 },
                 "5": {
-                    "name": "酥油烧饼",
+                    "name": "苍生·酥油烧饼",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -222,7 +222,7 @@
                     }
                 },
                 "6": {
-                    "name": "菹菜拌腱肉",
+                    "name": "苍生·菹菜拌腱肉",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -231,7 +231,7 @@
                     }
                 },
                 "7": {
-                    "name": "渝州小面·精",
+                    "name": "苍生·渝州小面·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -240,7 +240,7 @@
                     }
                 },
                 "8": {
-                    "name": "山城毛血旺·精",
+                    "name": "苍生·山城毛血旺·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -249,7 +249,7 @@
                     }
                 },
                 "9": {
-                    "name": "藤椒鱼片·精",
+                    "name": "苍生·藤椒鱼片·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -258,7 +258,7 @@
                     }
                 },
                 "10": {
-                    "name": "云州刀削面·精",
+                    "name": "苍生·云州刀削面·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -267,7 +267,7 @@
                     }
                 },
                 "11": {
-                    "name": "酥油烧饼·精",
+                    "name": "苍生·酥油烧饼·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -276,7 +276,7 @@
                     }
                 },
                 "12": {
-                    "name": "菹菜拌腱肉·精",
+                    "name": "苍生·菹菜拌腱肉·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -285,7 +285,7 @@
                     }
                 },
                 "13": {
-                    "name": "渝州酸辣粉",
+                    "name": "苍生·渝州酸辣粉",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -294,7 +294,7 @@
                     }
                 },
                 "14": {
-                    "name": "曲香羊肉泡馍",
+                    "name": "苍生·灵宝羊肉汤",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -303,7 +303,7 @@
                     }
                 },
                 "15": {
-                    "name": "萱草蒸鱼",
+                    "name": "苍生·蒸河鱼",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -312,7 +312,7 @@
                     }
                 },
                 "16": {
-                    "name": "羊肉臊子面",
+                    "name": "苍生·羊肉烩面",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -321,7 +321,7 @@
                     }
                 },
                 "17": {
-                    "name": "酥油烙馍",
+                    "name": "苍生·酥油烙馍",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -330,7 +330,7 @@
                     }
                 },
                 "18": {
-                    "name": "曲香蒸肉",
+                    "name": "苍生·曲香蒸肉",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -341,7 +341,7 @@
             },
             "34517": {
                 "1": {
-                    "name": "巴渝珍馐宴",
+                    "name": "苍生·巴渝珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -350,7 +350,7 @@
                     }
                 },
                 "2": {
-                    "name": "巴渝珍馐宴",
+                    "name": "苍生·巴渝珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -359,7 +359,7 @@
                     }
                 },
                 "3": {
-                    "name": "巴渝珍馐宴",
+                    "name": "苍生·巴渝珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -368,7 +368,7 @@
                     }
                 },
                 "4": {
-                    "name": "巴渝珍馐宴",
+                    "name": "苍生·巴渝珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -377,7 +377,7 @@
                     }
                 },
                 "5": {
-                    "name": "巴渝珍馐宴",
+                    "name": "苍生·巴渝珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -386,7 +386,7 @@
                     }
                 },
                 "6": {
-                    "name": "长安珍馐宴",
+                    "name": "苍生·长安珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -395,7 +395,7 @@
                     }
                 },
                 "7": {
-                    "name": "长安珍馐宴",
+                    "name": "苍生·长安珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -404,7 +404,7 @@
                     }
                 },
                 "8": {
-                    "name": "长安珍馐宴",
+                    "name": "苍生·长安珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -413,7 +413,7 @@
                     }
                 },
                 "9": {
-                    "name": "长安珍馐宴",
+                    "name": "苍生·长安珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -422,7 +422,7 @@
                     }
                 },
                 "10": {
-                    "name": "长安珍馐宴",
+                    "name": "苍生·长安珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -431,7 +431,7 @@
                     }
                 },
                 "11": {
-                    "name": "云中珍馐宴",
+                    "name": "苍生·云中珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -440,7 +440,7 @@
                     }
                 },
                 "12": {
-                    "name": "云中珍馐宴",
+                    "name": "苍生·云中珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -449,7 +449,7 @@
                     }
                 },
                 "13": {
-                    "name": "云中珍馐宴",
+                    "name": "苍生·云中珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -458,7 +458,7 @@
                     }
                 },
                 "14": {
-                    "name": "云中珍馐宴",
+                    "name": "苍生·云中珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -467,7 +467,7 @@
                     }
                 },
                 "15": {
-                    "name": "云中珍馐宴",
+                    "name": "苍生·云中珍馐宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -478,7 +478,7 @@
             },
             "34516": {
                 "1": {
-                    "name": "巴山夜雨宴",
+                    "name": "苍生·巴山夜雨宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -489,7 +489,7 @@
                     }
                 },
                 "2": {
-                    "name": "嘉陵月夜宴",
+                    "name": "苍生·嘉陵月夜宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -500,7 +500,7 @@
                     }
                 },
                 "3": {
-                    "name": "椒香暖玉宴",
+                    "name": "苍生·椒香暖玉宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -511,7 +511,7 @@
                     }
                 },
                 "4": {
-                    "name": "红汤沸鼎宴",
+                    "name": "苍生·红汤沸鼎宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -522,7 +522,7 @@
                     }
                 },
                 "5": {
-                    "name": "朝天门宴",
+                    "name": "苍生·朝天门宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -533,7 +533,7 @@
                     }
                 },
                 "6": {
-                    "name": "华岳开锋宴",
+                    "name": "苍生·华岳开锋宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -544,7 +544,7 @@
                     }
                 },
                 "7": {
-                    "name": "未央宫庭宴",
+                    "name": "苍生·未央宫庭宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -555,7 +555,7 @@
                     }
                 },
                 "8": {
-                    "name": "渭水清和宴",
+                    "name": "苍生·渭水清和宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -566,7 +566,7 @@
                     }
                 },
                 "9": {
-                    "name": "秦川鼎烹宴",
+                    "name": "苍生·秦川鼎烹宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -577,7 +577,7 @@
                     }
                 },
                 "10": {
-                    "name": "函谷关宴",
+                    "name": "苍生·函谷关宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -588,7 +588,7 @@
                     }
                 },
                 "11": {
-                    "name": "雁门猎风宴",
+                    "name": "苍生·雁门猎风宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -599,7 +599,7 @@
                     }
                 },
                 "12": {
-                    "name": "胡笳月夜宴",
+                    "name": "苍生·胡笳月夜宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -610,7 +610,7 @@
                     }
                 },
                 "13": {
-                    "name": "塞外暖羊宴",
+                    "name": "苍生·塞外暖羊宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -621,7 +621,7 @@
                     }
                 },
                 "14": {
-                    "name": "黄云牧火宴",
+                    "name": "苍生·黄云牧火宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -632,7 +632,7 @@
                     }
                 },
                 "15": {
-                    "name": "云中关宴",
+                    "name": "苍生·云中关宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -643,19 +643,19 @@
                     }
                 },
                 "16": {
-                    "name": "巴山夜雨宴",
+                    "name": "苍生·巴山夜雨宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1
                 },
                 "17": {
-                    "name": "巴山夜雨宴",
+                    "name": "苍生·巴山夜雨宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1
                 },
                 "18": {
-                    "name": "巴山夜雨宴",
+                    "name": "苍生·巴山夜雨宴",
                     "interval": 57600,
                     "max_stack": 1,
                     "max_tick": 1
@@ -665,7 +665,7 @@
         "10071": {
             "34527": {
                 "1": {
-                    "name": "五气归元丹",
+                    "name": "苍生·五气归元丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -674,7 +674,7 @@
                     }
                 },
                 "2": {
-                    "name": "五气归元丹",
+                    "name": "苍生·五气归元丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -683,7 +683,7 @@
                     }
                 },
                 "3": {
-                    "name": "五气归元丹",
+                    "name": "苍生·五气归元丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -692,7 +692,7 @@
                     }
                 },
                 "4": {
-                    "name": "五气归元丹",
+                    "name": "苍生·五气归元丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -701,7 +701,7 @@
                     }
                 },
                 "5": {
-                    "name": "五气归元丹",
+                    "name": "苍生·五气归元丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -710,7 +710,7 @@
                     }
                 },
                 "6": {
-                    "name": "五气归元丹·精",
+                    "name": "苍生·五气归元丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -719,7 +719,7 @@
                     }
                 },
                 "7": {
-                    "name": "五气归元丹·精",
+                    "name": "苍生·五气归元丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -728,7 +728,7 @@
                     }
                 },
                 "8": {
-                    "name": "五气归元丹·精",
+                    "name": "苍生·五气归元丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -737,7 +737,7 @@
                     }
                 },
                 "9": {
-                    "name": "五气归元丹·精",
+                    "name": "苍生·五气归元丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -746,7 +746,7 @@
                     }
                 },
                 "10": {
-                    "name": "五气归元丹·精",
+                    "name": "苍生·五气归元丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -755,7 +755,7 @@
                     }
                 },
                 "11": {
-                    "name": "五气培元丸",
+                    "name": "苍生·五气培元丸",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -764,7 +764,7 @@
                     }
                 },
                 "12": {
-                    "name": "五气培元丸",
+                    "name": "苍生·五气培元丸",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -773,7 +773,7 @@
                     }
                 },
                 "13": {
-                    "name": "五气培元丸",
+                    "name": "苍生·五气培元丸",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -782,7 +782,7 @@
                     }
                 },
                 "14": {
-                    "name": "五气培元丸",
+                    "name": "苍生·五气培元丸",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -791,7 +791,7 @@
                     }
                 },
                 "15": {
-                    "name": "五气培元丸",
+                    "name": "苍生·五气培元丸",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -802,7 +802,7 @@
             },
             "34525": {
                 "1": {
-                    "name": "巴山凝神丹",
+                    "name": "苍生·巴山凝神丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -811,7 +811,7 @@
                     }
                 },
                 "2": {
-                    "name": "渝州摧锋丹",
+                    "name": "苍生·渝州摧锋丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -820,7 +820,7 @@
                     }
                 },
                 "3": {
-                    "name": "函谷疾咏丹",
+                    "name": "苍生·函谷疾咏丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -829,7 +829,7 @@
                     }
                 },
                 "4": {
-                    "name": "中原破阵丹",
+                    "name": "苍生·中原破阵丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -838,7 +838,7 @@
                     }
                 },
                 "5": {
-                    "name": "河洛生息丹",
+                    "name": "苍生·河洛生息丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -847,7 +847,7 @@
                     }
                 },
                 "6": {
-                    "name": "云州固阵丹",
+                    "name": "苍生·云州固阵丹",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -856,7 +856,7 @@
                     }
                 },
                 "7": {
-                    "name": "巴山凝神丹·精",
+                    "name": "苍生·巴山凝神丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -865,7 +865,7 @@
                     }
                 },
                 "8": {
-                    "name": "渝州摧锋丹·精",
+                    "name": "苍生·渝州摧锋丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -874,7 +874,7 @@
                     }
                 },
                 "9": {
-                    "name": "函谷疾咏丹·精",
+                    "name": "苍生·函谷疾咏丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -883,7 +883,7 @@
                     }
                 },
                 "10": {
-                    "name": "中原破阵丹·精",
+                    "name": "苍生·中原破阵丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -892,7 +892,7 @@
                     }
                 },
                 "11": {
-                    "name": "河洛生息丹·精",
+                    "name": "苍生·河洛生息丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -901,7 +901,7 @@
                     }
                 },
                 "12": {
-                    "name": "云州固阵丹·精",
+                    "name": "苍生·云州固阵丹·精",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -910,7 +910,7 @@
                     }
                 },
                 "13": {
-                    "name": "巴山凝神散",
+                    "name": "苍生·巴山凝神散",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -919,7 +919,7 @@
                     }
                 },
                 "14": {
-                    "name": "渝州摧锋散",
+                    "name": "苍生·渝州摧锋散",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -928,7 +928,7 @@
                     }
                 },
                 "15": {
-                    "name": "函谷疾咏散",
+                    "name": "苍生·函谷疾咏散",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -937,7 +937,7 @@
                     }
                 },
                 "16": {
-                    "name": "中原破阵散",
+                    "name": "苍生·中原破阵散",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -946,7 +946,7 @@
                     }
                 },
                 "17": {
-                    "name": "河洛生息散",
+                    "name": "苍生·河洛生息散",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -955,7 +955,7 @@
                     }
                 },
                 "18": {
-                    "name": "云州固阵散",
+                    "name": "苍生·云州固阵散",
                     "interval": 28800,
                     "max_stack": 1,
                     "max_tick": 1,
@@ -2636,7 +2636,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 20
+                        "strain_base": 57
                     }
                 },
                 "19": {
@@ -2645,7 +2645,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 22
+                        "strain_base": 64
                     }
                 },
                 "20": {
@@ -2654,7 +2654,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 25
+                        "strain_base": 72
                     }
                 },
                 "21": {
@@ -2663,7 +2663,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 27
+                        "strain_base": 77
                     }
                 },
                 "22": {
@@ -2672,7 +2672,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 29
+                        "strain_base": 84
                     }
                 },
                 "23": {
@@ -2681,7 +2681,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 1
+                        "strain_base": 2
                     }
                 },
                 "24": {
@@ -2690,7 +2690,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 3
+                        "strain_base": 7
                     }
                 },
                 "25": {
@@ -2699,7 +2699,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 7
+                        "strain_base": 17
                     }
                 },
                 "26": {
@@ -2708,7 +2708,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 12
+                        "strain_base": 30
                     }
                 },
                 "27": {
@@ -2717,7 +2717,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 17
+                        "strain_base": 41
                     }
                 },
                 "28": {
@@ -2726,7 +2726,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 21
+                        "strain_base": 52
                     }
                 },
                 "29": {
@@ -2735,7 +2735,7 @@
                     "max_stack": 5,
                     "max_tick": 1,
                     "attributes": {
-                        "strain_base": 27
+                        "strain_base": 65
                     }
                 }
             }

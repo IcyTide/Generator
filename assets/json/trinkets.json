@@ -50455,7 +50455,7 @@
     },
     "49958": {
         "id": 49958,
-        "name": "动寒星",
+        "name": "寂清芒",
         "school": "精简",
         "kind": "防御",
         "position": "ring",
@@ -50464,7 +50464,7 @@
         "score": 56,
         "max_strength": 6,
         "icon_id": 1233,
-        "desc": "<Text>text=\"月照孤窗霜满庭，砧声入夜动寒星。\" font=100 </text>",
+        "desc": "<Text>text=\"寂夜屏息风声止，一点寒芒没远山。\" font=100 </text>",
         "base": [
             {
                 "attr": "atInvalid",
@@ -50535,7 +50535,7 @@
     },
     "49957": {
         "id": 49957,
-        "name": "晚山青",
+        "name": "朔暮碎野",
         "school": "精简",
         "kind": "防御",
         "position": "ring",
@@ -50544,7 +50544,7 @@
         "score": 56,
         "max_strength": 6,
         "icon_id": 1229,
-        "desc": "<Text>text=\"檐铃初歇暮云低，雨过空阶晚山青。\" font=100 </text>",
+        "desc": "<Text>text=\"飞骑卷尘掩落日，鸣镝破空慑晚霜。\" font=100 </text>",
         "base": [
             {
                 "attr": "atInvalid",
@@ -50615,7 +50615,7 @@
     },
     "49956": {
         "id": 49956,
-        "name": "任孤舟",
+        "name": "月候空扉",
         "school": "精简",
         "kind": "防御",
         "position": "ring",
@@ -50624,7 +50624,7 @@
         "score": 56,
         "max_strength": 6,
         "icon_id": 1228,
-        "desc": "<Text>text=\"云起青冥开远岫，江天浩荡任孤舟。\" font=100 </text>",
+        "desc": "<Text>text=\"明月曾随征骑远，今宵空照旧营门。\" font=100 </text>",
         "base": [
             {
                 "attr": "atInvalid",
@@ -50655,8 +50655,14 @@
             {
                 "attr": "atMagicShield",
                 "attr_type": "magical_shield_base",
-                "value": 581,
+                "value": 492,
                 "desc": "<text>text=\"内功防御等级提高{}\" font=105 </text>"
+            },
+            {
+                "attr": "atHasteBase",
+                "attr_type": "haste_base",
+                "value": 89,
+                "desc": "<text>text=\"加速等级提高{}\" font=105 </text>"
             },
             {
                 "attr": "atToughnessBase",
@@ -50683,7 +50689,7 @@
     },
     "49955": {
         "id": 49955,
-        "name": "风云阔",
+        "name": "霜镝遥",
         "school": "精简",
         "kind": "防御",
         "position": "ring",
@@ -50692,7 +50698,7 @@
         "score": 56,
         "max_strength": 6,
         "icon_id": 4258,
-        "desc": "<Text>text=\"笑看风云千里阔，独凭侠气镇八方。\" font=100 </text>",
+        "desc": "<Text>text=\"银镫踏碎长河月，羽箭穿云过朔风。\" font=100 </text>",
         "base": [
             {
                 "attr": "atInvalid",
@@ -50723,8 +50729,14 @@
             {
                 "attr": "atPhysicsShieldBase",
                 "attr_type": "physical_shield_base",
-                "value": 581,
+                "value": 492,
                 "desc": "<text>text=\"外功防御等级提高{}\" font=105 </text>"
+            },
+            {
+                "attr": "atHasteBase",
+                "attr_type": "haste_base",
+                "value": 89,
+                "desc": "<text>text=\"加速等级提高{}\" font=105 </text>"
             },
             {
                 "attr": "atToughnessBase",
@@ -50751,7 +50763,7 @@
     },
     "49954": {
         "id": 49954,
-        "name": "霜落川",
+        "name": "霜缄夜",
         "school": "精简",
         "kind": "治疗",
         "position": "ring",
@@ -50760,7 +50772,7 @@
         "score": 56,
         "max_strength": 6,
         "icon_id": 1231,
-        "desc": "<Text>text=\"云野风起吹芦荡，霜落长川照远荒。\" font=100 </text>",
+        "desc": "<Text>text=\"半城烟水浸冷月，长街一夜覆新霜。\" font=100 </text>",
         "base": [
             {
                 "attr": "atInvalid",
@@ -50804,7 +50816,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_41061_5",
-                "desc": "<Text>text=\"进入战斗后额外提高60点治疗成效。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"进入战斗后额外提高63点全会心效果等级。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [],
@@ -50813,7 +50825,7 @@
     },
     "49953": {
         "id": 49953,
-        "name": "惊梦客",
+        "name": "月边芜",
         "school": "精简",
         "kind": "治疗",
         "position": "ring",
@@ -50822,7 +50834,7 @@
         "score": 56,
         "max_strength": 6,
         "icon_id": 1234,
-        "desc": "<Text>text=\"松影横窗侵夜色，夜雨敲窗惊梦客。\" font=100 </text>",
+        "desc": "<Text>text=\"西风吹老边城草，霜月无声照断垣。\" font=100 </text>",
         "base": [
             {
                 "attr": "atInvalid",
@@ -50872,7 +50884,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_41061_4",
-                "desc": "<Text>text=\"进入战斗后额外提高53点治疗成效。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"进入战斗后额外提高63点全会心效果等级。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [],
@@ -50881,7 +50893,7 @@
     },
     "49952": {
         "id": 49952,
-        "name": "花待明",
+        "name": "遥雪籁",
         "school": "精简",
         "kind": "治疗",
         "position": "ring",
@@ -50890,7 +50902,7 @@
         "score": 56,
         "max_strength": 6,
         "icon_id": 1230,
-        "desc": "<Text>text=\"清风细雨洗尘痕，花明小径待归人。\" font=100 </text>",
+        "desc": "<Text>text=\"空楼一夜听风雪，旧梦三更未肯休。\" font=100 </text>",
         "base": [
             {
                 "attr": "atInvalid",
@@ -50940,7 +50952,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_41061_4",
-                "desc": "<Text>text=\"进入战斗后额外提高53点治疗成效。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"进入战斗后额外提高63点全会心效果等级。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [],

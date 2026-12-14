@@ -836,7 +836,7 @@
         "29694": {
             "29695": {
                 "8": {
-                    "name": "烬灭",
+                    "name": "神兵·川乌射罔",
                     "damages": [
                         {
                             "damage": "int(int(int(int(int(int(int(int(int(int(int(int(12 + rand + int(poison_attack_power * 0.8217631316975627))) * (1 + magical_damage_addition)) * (1 + skill_damage_addition)) * (1 + move_state_damage_addition)) * (1 + poison_overcome)) * shield_constant / (int(poison_shield * (1 - all_shield_ignore / 1024)) + shield_constant)) * (1 + is_critical * (poison_critical_power - 1))) * (1 - (level - 50) * 0.05)) * (1 + strain)) * (1 + pve_damage_addition)) * (1 + poison_damage_scale))",
@@ -1073,24 +1073,24 @@
                     "name": "无观·荒",
                     "damages": [
                         {
-                            "damage": "int(int(10268 * (1 - (level - 50) * 0.05)) * (1 + damage_scale))"
+                            "damage": "int(int(31404 * (1 - (level - 50) * 0.05)) * (1 + damage_scale))"
                         }
                     ],
                     "critical_strike": "0",
                     "skill_attribute": {
-                        "custom_damage_base": "10268"
+                        "custom_damage_base": "31404"
                     }
                 },
                 "10": {
                     "name": "无观·荒",
                     "damages": [
                         {
-                            "damage": "int(int(11979 * (1 - (level - 50) * 0.05)) * (1 + damage_scale))"
+                            "damage": "int(int(36638 * (1 - (level - 50) * 0.05)) * (1 + damage_scale))"
                         }
                     ],
                     "critical_strike": "0",
                     "skill_attribute": {
-                        "custom_damage_base": "11979"
+                        "custom_damage_base": "36638"
                     }
                 },
                 "11": {

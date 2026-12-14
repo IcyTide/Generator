@@ -472,7 +472,7 @@ SKILLS = {
         29694: {
             29695: {
                 8: {
-                    "name": "烬灭",
+                    "name": "神兵·川乌射罔",
                     "comment": "",
                     "critical_strike": "poison_critical_strike",
                     "damages": [
@@ -620,7 +620,7 @@ SKILLS = {
                     "comment": "",
                     "critical_strike": "0",
                     "damages": [
-                        "int(int(10268 * (1 - (level - 50) * 0.05)) * (1 + damage_scale))"
+                        "int(int(31404 * (1 - (level - 50) * 0.05)) * (1 + damage_scale))"
                     ]
                 },
                 10: {
@@ -628,7 +628,7 @@ SKILLS = {
                     "comment": "",
                     "critical_strike": "0",
                     "damages": [
-                        "int(int(11979 * (1 - (level - 50) * 0.05)) * (1 + damage_scale))"
+                        "int(int(36638 * (1 - (level - 50) * 0.05)) * (1 + damage_scale))"
                     ]
                 },
                 11: {

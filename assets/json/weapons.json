@@ -11481,7 +11481,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_13",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -11574,7 +11574,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_14",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -11667,7 +11667,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_14",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -11766,7 +11766,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_13",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -11859,7 +11859,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_14",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -11952,7 +11952,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_14",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -12051,7 +12051,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_13",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -12144,7 +12144,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_14",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -12237,7 +12237,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_14",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -12336,7 +12336,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_13",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -12429,7 +12429,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_14",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -12522,7 +12522,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_14",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -21801,7 +21801,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_9",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -21894,7 +21894,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_10",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -21987,7 +21987,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_10",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22086,7 +22086,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_9",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22179,7 +22179,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_10",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22272,7 +22272,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_10",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22371,7 +22371,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_9",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22464,7 +22464,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_10",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22557,7 +22557,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_10",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22656,7 +22656,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_9",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22749,7 +22749,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_10",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -22842,7 +22842,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_38950_10",
-                "desc": "<Text>text=\"命中目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标后对目标造成一段伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -58235,7 +58235,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -58328,7 +58328,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -58421,7 +58421,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -58514,7 +58514,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -58607,7 +58607,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -58700,7 +58700,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -58793,7 +58793,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -58886,7 +58886,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -58979,7 +58979,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59072,7 +59072,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59165,7 +59165,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59258,7 +59258,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59351,7 +59351,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59444,7 +59444,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59537,7 +59537,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59630,7 +59630,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59723,7 +59723,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59816,7 +59816,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -59909,7 +59909,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60002,7 +60002,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60095,7 +60095,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60188,7 +60188,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60281,7 +60281,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60374,7 +60374,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60467,7 +60467,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60560,7 +60560,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60653,7 +60653,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60746,7 +60746,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60839,7 +60839,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -60932,7 +60932,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61025,7 +61025,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61118,7 +61118,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61211,7 +61211,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61304,7 +61304,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61397,7 +61397,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61490,7 +61490,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61583,7 +61583,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61676,7 +61676,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61769,7 +61769,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61862,7 +61862,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -61955,7 +61955,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62048,7 +62048,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62141,7 +62141,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62234,7 +62234,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62327,7 +62327,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62420,7 +62420,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62513,7 +62513,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62606,7 +62606,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62699,7 +62699,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62792,7 +62792,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62885,7 +62885,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -62978,7 +62978,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -63071,7 +63071,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -63164,7 +63164,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -63257,7 +63257,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -63350,7 +63350,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_87",
+                "value": "gain_47079_4",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高778点治疗成效和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -63443,7 +63443,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -63536,7 +63536,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_88",
+                "value": "gain_47079_5",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高778点全攻击和333点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -99542,7 +99542,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -99635,7 +99635,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -99728,7 +99728,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -99821,7 +99821,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -99914,7 +99914,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100007,7 +100007,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100100,7 +100100,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100193,7 +100193,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100286,7 +100286,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100379,7 +100379,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100472,7 +100472,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100565,7 +100565,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100658,7 +100658,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100751,7 +100751,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100844,7 +100844,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -100937,7 +100937,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101030,7 +101030,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101123,7 +101123,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101216,7 +101216,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101309,7 +101309,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101402,7 +101402,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101495,7 +101495,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101588,7 +101588,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101681,7 +101681,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101774,7 +101774,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101867,7 +101867,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -101960,7 +101960,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102053,7 +102053,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102146,7 +102146,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102239,7 +102239,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102332,7 +102332,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102425,7 +102425,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102518,7 +102518,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102611,7 +102611,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102704,7 +102704,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102797,7 +102797,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102890,7 +102890,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -102983,7 +102983,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103076,7 +103076,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103169,7 +103169,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103262,7 +103262,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103355,7 +103355,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103448,7 +103448,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103541,7 +103541,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103634,7 +103634,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103727,7 +103727,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103820,7 +103820,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -103913,7 +103913,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104006,7 +104006,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104099,7 +104099,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104192,7 +104192,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104285,7 +104285,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104378,7 +104378,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104471,7 +104471,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104564,7 +104564,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104657,7 +104657,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_84",
+                "value": "gain_47079_1",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·海纳效果，提高539点治疗成效和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104750,7 +104750,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],
@@ -104843,7 +104843,7 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_4876_85",
+                "value": "gain_47079_2",
                 "desc": "<Text>text=\"装备：命中侠士后有一定几率获得雷·灭气效果，提高539点全攻击和231点全会心等级。不可与该类其他气劲并存。名剑大会中无法生效。\\\\\" font=101 </text>"
             }
         ],

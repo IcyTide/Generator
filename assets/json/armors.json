@@ -16212,7 +16212,7 @@
     },
     "112546": {
         "id": 112546,
-        "name": "虚实相生_测试用",
+        "name": "离熄锋",
         "school": "精简",
         "kind": "防御",
         "position": "wrist",
@@ -16221,7 +16221,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28477,
-        "desc": "<Text>text=\"虚实相生形难觅，暗雷伏地敌先寒。\" font=100 </text>",
+        "desc": "<Text>text=\"百工若为苍生计，岂教机巧作兵戈。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -16289,7 +16289,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_42895_3",
-                "desc": "<Text>text=\"命中目标后获得最大生命值10%的护盾，持续5秒，护盾存在期间自身伤害及仇恨提高5%，护盾提前结束时对当前目标造成一次反击，该效果每30秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中目标后获得最大生命值10%的护盾，持续5秒，护盾存在期间自身伤害及仇恨提高5%，护盾提前结束时对当前非侠士目标造成一次反击，该效果每30秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -16311,7 +16311,7 @@
     },
     "112545": {
         "id": 112545,
-        "name": "藏形匿迹_测试用",
+        "name": "铸垣心",
         "school": "精简",
         "kind": "防御",
         "position": "wrist",
@@ -16320,7 +16320,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28477,
-        "desc": "<Text>text=\"藏形匿迹身似烟，鬼影无踪刀自偏。\" font=100 </text>",
+        "desc": "<Text>text=\"千仞坚城犹可破，万众同心固金汤。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -16388,7 +16388,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_42895_3",
-                "desc": "<Text>text=\"命中目标后获得最大生命值10%的护盾，持续5秒，护盾存在期间自身伤害及仇恨提高5%，护盾提前结束时对当前目标造成一次反击，该效果每30秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中目标后获得最大生命值10%的护盾，持续5秒，护盾存在期间自身伤害及仇恨提高5%，护盾提前结束时对当前非侠士目标造成一次反击，该效果每30秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -16410,7 +16410,7 @@
     },
     "112544": {
         "id": 112544,
-        "name": "化骨承风_测试用",
+        "name": "千稔青",
         "school": "精简",
         "kind": "防御",
         "position": "wrist",
@@ -16419,7 +16419,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28477,
-        "desc": "<Text>text=\"化骨承风力已散，柔水裂石势无边。\" font=100 </text>",
+        "desc": "<Text>text=\"好雨无声滋沃野，千畴一夜抱新青。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -16450,8 +16450,14 @@
             {
                 "attr": "atMagicShield",
                 "attr_type": "magical_shield_base",
-                "value": 814,
+                "value": 689,
                 "desc": "<text>text=\"内功防御等级提高{}\" font=105 </text>"
+            },
+            {
+                "attr": "atHasteBase",
+                "attr_type": "haste_base",
+                "value": 125,
+                "desc": "<text>text=\"加速等级提高{}\" font=105 </text>"
             },
             {
                 "attr": "atToughnessBase",
@@ -16475,7 +16481,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_42895_3",
-                "desc": "<Text>text=\"命中目标后获得最大生命值10%的护盾，持续5秒，护盾存在期间自身伤害及仇恨提高5%，护盾提前结束时对当前目标造成一次反击，该效果每30秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中目标后获得最大生命值10%的护盾，持续5秒，护盾存在期间自身伤害及仇恨提高5%，护盾提前结束时对当前非侠士目标造成一次反击，该效果每30秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -16497,7 +16503,7 @@
     },
     "112543": {
         "id": 112543,
-        "name": "铁幕沉渊_测试用",
+        "name": "濯新露",
         "school": "精简",
         "kind": "防御",
         "position": "wrist",
@@ -16506,7 +16512,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28477,
-        "desc": "<Text>text=\"铁幕沉渊气如山，万刃难入寸步寒。\" font=100 </text>",
+        "desc": "<Text>text=\"一寸新苗承雨露，几番寒暑候丰年。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -16537,8 +16543,14 @@
             {
                 "attr": "atPhysicsShieldBase",
                 "attr_type": "physical_shield_base",
-                "value": 814,
+                "value": 689,
                 "desc": "<text>text=\"外功防御等级提高{}\" font=105 </text>"
+            },
+            {
+                "attr": "atHasteBase",
+                "attr_type": "haste_base",
+                "value": 125,
+                "desc": "<text>text=\"加速等级提高{}\" font=105 </text>"
             },
             {
                 "attr": "atToughnessBase",
@@ -16562,7 +16574,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_42895_3",
-                "desc": "<Text>text=\"命中目标后获得最大生命值10%的护盾，持续5秒，护盾存在期间自身伤害及仇恨提高5%，护盾提前结束时对当前目标造成一次反击，该效果每30秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中目标后获得最大生命值10%的护盾，持续5秒，护盾存在期间自身伤害及仇恨提高5%，护盾提前结束时对当前非侠士目标造成一次反击，该效果每30秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -16584,7 +16596,7 @@
     },
     "112536": {
         "id": 112536,
-        "name": "一线悬魂_测试用",
+        "name": "说丰穗",
         "school": "精简",
         "kind": "治疗",
         "position": "wrist",
@@ -16593,7 +16605,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28477,
-        "desc": "<Text>text=\"一线悬魂人似死，落雪无声夜自愈。\" font=100 </text>",
+        "desc": "<Text>text=\"稻浪千层翻落日，一担秋色过长堤。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -16642,16 +16654,16 @@
         ],
         "embed": [
             {
-                "attr": "atAllTypeCriticalStrike",
-                "attr_type": "all_critical_strike_base",
-                "value": 304,
-                "desc": "<text>text=\"全会心等级提高{}\" font=105 </text>"
-            },
-            {
                 "attr": "atTherapyPowerBase",
                 "attr_type": "therapy_power_base",
                 "value": 304,
                 "desc": "<text>text=\"治疗成效提高{}\" font=105 </text>"
+            },
+            {
+                "attr": "atMagicCriticalStrike",
+                "attr_type": "magical_critical_strike_base",
+                "value": 304,
+                "desc": "<text>text=\"内功会心等级提高{}\" font=105 </text>"
             }
         ],
         "set_id": 0,
@@ -16659,7 +16671,7 @@
     },
     "112535": {
         "id": 112535,
-        "name": "引毒归元_测试用",
+        "name": "烟煦寒扉",
         "school": "精简",
         "kind": "治疗",
         "position": "wrist",
@@ -16668,7 +16680,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28477,
-        "desc": "<Text>text=\"引毒归元三寸气，残火不熄照空林。\" font=100 </text>",
+        "desc": "<Text>text=\"万姓悲欢皆入眼，愿教寒户有炊烟。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -16740,7 +16752,7 @@
     },
     "112534": {
         "id": 112534,
-        "name": "枯髓回春_测试用",
+        "name": "春醒青",
         "school": "精简",
         "kind": "治疗",
         "position": "wrist",
@@ -16749,7 +16761,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28477,
-        "desc": "<Text>text=\"枯髓回春血未冷，断骨续命气重生。\" font=100 </text>",
+        "desc": "<Text>text=\"冻土初开春有信，东风吹醒万畴青。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -16880,7 +16892,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_42767_3",
-                "desc": "<Text>text=\"命中目标将附带一段持续伤害，持续10秒，且会根据自身加速等级延长持续伤害时间（存在上限），该效果每40秒最多且同类效果只触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标将附带一段持续伤害，持续10秒，且会根据自身加速等级延长持续伤害时间（存在上限），该效果每40秒最多且同类效果只触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -16967,7 +16979,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_5",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -17042,7 +17054,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_7",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -17123,7 +17135,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_6",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -17204,7 +17216,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_6",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -17291,7 +17303,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_4",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -17366,7 +17378,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_7",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -17822,7 +17834,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_42767_3",
-                "desc": "<Text>text=\"命中目标将附带一段持续伤害，持续10秒，且会根据自身加速等级延长持续伤害时间（存在上限），该效果每40秒最多且同类效果只触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标将附带一段持续伤害，持续10秒，且会根据自身加速等级延长持续伤害时间（存在上限），该效果每40秒最多且同类效果只触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -17909,7 +17921,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_5",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -17984,7 +17996,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_7",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -18065,7 +18077,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_6",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -18146,7 +18158,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_6",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -18233,7 +18245,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_4",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -18308,7 +18320,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_40788_7",
-                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"若自身生命值高于最大生命值的75%，则命中非侠士目标后对目标造成一次伤害，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -138339,7 +138351,7 @@
     },
     "112550": {
         "id": 112550,
-        "name": "动星辰_测试用",
+        "name": "血烬问",
         "school": "精简",
         "kind": "防御",
         "position": "belt",
@@ -138348,7 +138360,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28481,
-        "desc": "<Text>text=\"一喝散作苍崖雪，半影浮沉碧落星。\" font=100 </text>",
+        "desc": "<Text>text=\"旧垒残旗皆血证，未偿宿债付刀锋。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -138438,7 +138450,7 @@
     },
     "112549": {
         "id": 112549,
-        "name": "金鸣渡_测试用",
+        "name": "移宸曜",
         "school": "精简",
         "kind": "防御",
         "position": "belt",
@@ -138447,7 +138459,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28481,
-        "desc": "<Text>text=\"金音渡荒野，石影锁寒峰。\" font=100 </text>",
+        "desc": "<Text>text=\"黄道回旋移斗柄，宸曜转寰破天衡。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -138537,7 +138549,7 @@
     },
     "112548": {
         "id": 112548,
-        "name": "锋霞沐_测试用",
+        "name": "挽客魂",
         "school": "精简",
         "kind": "防御",
         "position": "belt",
@@ -138546,7 +138558,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28481,
-        "desc": "<Text>text=\"狼烟立马横刀处，火里挥戈敌破时。\" font=100 </text>",
+        "desc": "<Text>text=\"长索回空缠客影，木身无语摄人魂。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -138577,8 +138589,14 @@
             {
                 "attr": "atMagicShield",
                 "attr_type": "magical_shield_base",
-                "value": 814,
+                "value": 689,
                 "desc": "<text>text=\"内功防御等级提高{}\" font=105 </text>"
+            },
+            {
+                "attr": "atHasteBase",
+                "attr_type": "haste_base",
+                "value": 125,
+                "desc": "<text>text=\"加速等级提高{}\" font=105 </text>"
             },
             {
                 "attr": "atToughnessBase",
@@ -138624,7 +138642,7 @@
     },
     "112547": {
         "id": 112547,
-        "name": "御波逐影_测试用",
+        "name": "冢枯尘",
         "school": "精简",
         "kind": "防御",
         "position": "belt",
@@ -138633,7 +138651,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28481,
-        "desc": "<Text>text=\"跨鲤寻仙迹，骑鲸入海门。\" font=100 </text>",
+        "desc": "<Text>text=\"寒芒一线穿枯骨，白月无声照旧尘。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -138664,8 +138682,14 @@
             {
                 "attr": "atPhysicsShieldBase",
                 "attr_type": "physical_shield_base",
-                "value": 814,
+                "value": 689,
                 "desc": "<text>text=\"外功防御等级提高{}\" font=105 </text>"
+            },
+            {
+                "attr": "atHasteBase",
+                "attr_type": "haste_base",
+                "value": 125,
+                "desc": "<text>text=\"加速等级提高{}\" font=105 </text>"
             },
             {
                 "attr": "atToughnessBase",
@@ -138711,7 +138735,7 @@
     },
     "112539": {
         "id": 112539,
-        "name": "沧溟游_测试用",
+        "name": "吹梦关",
         "school": "精简",
         "kind": "治疗",
         "position": "belt",
@@ -138720,7 +138744,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28481,
-        "desc": "<Text>text=\"麟游青嶂外，祥光映海河。\" font=100 </text>",
+        "desc": "<Text>text=\"断戟沉沙人未还，秋风吹梦到乡关。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -138763,22 +138787,22 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_41059_4",
-                "desc": "<Text>text=\"战斗中治疗生命值不高于50%的目标时，使自身和该目标的外功防御及内功防御提高216点，持续10秒，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "value": "gain_47161_4",
+                "desc": "<Text>text=\"战斗中治疗气血值不高于30%的友方目标时，使自身全会心等级提高1142点、全会心效果等级提高280点，持续6秒，该效果每60秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
-            {
-                "attr": "atAllTypeCriticalStrike",
-                "attr_type": "all_critical_strike_base",
-                "value": 304,
-                "desc": "<text>text=\"全会心等级提高{}\" font=105 </text>"
-            },
             {
                 "attr": "atTherapyPowerBase",
                 "attr_type": "therapy_power_base",
                 "value": 304,
                 "desc": "<text>text=\"治疗成效提高{}\" font=105 </text>"
+            },
+            {
+                "attr": "atSpiritBase",
+                "attr_type": "spirit_base",
+                "value": 304,
+                "desc": "<text>text=\"根骨提高{}\" font=106 </text>"
             }
         ],
         "set_id": 0,
@@ -138786,7 +138810,7 @@
     },
     "112538": {
         "id": 112538,
-        "name": "万籁千山_测试用",
+        "name": "参商孤",
         "school": "精简",
         "kind": "治疗",
         "position": "belt",
@@ -138795,7 +138819,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28481,
-        "desc": "<Text>text=\"云根生瑞草，九光耀碧岑。\" font=100 </text>",
+        "desc": "<Text>text=\"参商错落无归路，长宵尽处葬孤魂。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -138844,8 +138868,8 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_41059_4",
-                "desc": "<Text>text=\"战斗中治疗生命值不高于50%的目标时，使自身和该目标的外功防御及内功防御提高216点，持续10秒，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "value": "gain_47161_4",
+                "desc": "<Text>text=\"战斗中治疗气血值不高于30%的友方目标时，使自身全会心等级提高1142点、全会心效果等级提高280点，持续6秒，该效果每60秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -138867,7 +138891,7 @@
     },
     "112537": {
         "id": 112537,
-        "name": "千山沐_测试用",
+        "name": "朽骸舞",
         "school": "精简",
         "kind": "治疗",
         "position": "belt",
@@ -138876,7 +138900,7 @@
         "score": 79,
         "max_strength": 6,
         "icon_id": 28481,
-        "desc": "<Text>text=\"瑞霭千山绕，风定玉珠悬。\" font=100 </text>",
+        "desc": "<Text>text=\"朽骨牵丝犹作舞，空眸不识眼前人。\" font=100 </text>",
         "base": [
             {
                 "attr": "atPhysicsShieldBase",
@@ -138925,8 +138949,8 @@
             {
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
-                "value": "gain_41059_4",
-                "desc": "<Text>text=\"战斗中治疗生命值不高于50%的目标时，使自身和该目标的外功防御及内功防御提高216点，持续10秒，该效果每10秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "value": "gain_47161_4",
+                "desc": "<Text>text=\"战斗中治疗气血值不高于30%的友方目标时，使自身全会心等级提高1142点、全会心效果等级提高280点，持续6秒，该效果每60秒最多触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -139007,7 +139031,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_42767_3",
-                "desc": "<Text>text=\"命中目标将附带一段持续伤害，持续10秒，且会根据自身加速等级延长持续伤害时间（存在上限），该效果每40秒最多且同类效果只触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标将附带一段持续伤害，持续10秒，且会根据自身加速等级延长持续伤害时间（存在上限），该效果每40秒最多且同类效果只触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
@@ -139949,7 +139973,7 @@
                 "attr": "atSkillEventHandler",
                 "attr_type": "event",
                 "value": "gain_42767_3",
-                "desc": "<Text>text=\"命中目标将附带一段持续伤害，持续10秒，且会根据自身加速等级延长持续伤害时间（存在上限），该效果每40秒最多且同类效果只触发一次。名剑大会中无法生效。\" font=101 </text>"
+                "desc": "<Text>text=\"命中非侠士目标将附带一段持续伤害，持续10秒，且会根据自身加速等级延长持续伤害时间（存在上限），该效果每40秒最多且同类效果只触发一次。名剑大会中无法生效。\" font=101 </text>"
             }
         ],
         "embed": [
