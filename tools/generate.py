@@ -13,7 +13,7 @@ KINDS = set(sum([[kungfu.kind, kungfu.major] for kungfu in SUPPORT_KUNGFUS], [])
 SCHOOLS = set(["精简", "通用"] + [kungfu.school for kungfu in SUPPORT_KUNGFUS])
 
 MIN_EQUIP_LEVEL = 940
-PVP_MIN_EQUIP_LEVEL = 1260
+PVP_MIN_EQUIP_LEVEL = 965
 PVX_MIN_EQUIP_LEVEL = 965
 ENCHANT_START_ID = 16474
 
